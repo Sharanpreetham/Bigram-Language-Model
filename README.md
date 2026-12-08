@@ -1,12 +1,12 @@
 # Character Bigrams
 
-![Character Bigrams — From transition counts to learned logits.](docs/banner.svg)
+![Character transition count matrix for four example names](docs/cover.png)
 
 Two views of the same character-level language model: a smoothed transition table and a PyTorch network that learns next-character probabilities.
 
-**[Explore the visual demo](docs/index.html)** · **[Read the notebook](MakeMore.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
+**[Get the browser explorer](docs/index.html)** · **[Read the notebook](MakeMore.ipynb)** · **[See the project collection](https://github.com/Sharanpreetham/SharanPreetham)**
 
-The browser explorer runs locally: download this repository, then open `docs/index.html`. GitHub displays HTML source rather than executing it. The explorer is an educational companion; its toy examples are labelled separately from notebook results.
+To run the browser explorer, download this repository and open `docs/index.html`. It uses small examples you can change and replay.
 
 ## What is implemented
 
@@ -32,9 +32,12 @@ A bigram sees only the immediately preceding character. It can model local spell
 
 ![Original character transition counts](heatmap.png)
 
-## A useful question to explore
+<details>
+<summary>Add a name twice</summary>
 
-**Why does row normalization turn counts into a next-character model?** The source and visual explorer show the mechanics behind the answer.
+Select one of its characters in the heatmap and compare that row before and after. The model estimates a distribution for each preceding character.
+
+</details>
 
 ## Learning context
 
