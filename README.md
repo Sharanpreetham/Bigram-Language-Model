@@ -1,5 +1,7 @@
 # Character Bigrams
 
+> **Moved.** This project now lives in [zero-to-hero/1-bigram](https://github.com/Sharanpreetham/zero-to-hero/tree/main/1-bigram). This copy is archived and kept for its history.
+
 ![Character transition count matrix for four example names](docs/cover.png)
 
 Two views of the same character-level language model: a smoothed transition table and a PyTorch network that learns next-character probabilities.
